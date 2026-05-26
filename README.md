@@ -14,3 +14,25 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Sakshi Jha 👋
+
+## B.Tech AIML Student at IGDTUW
+
+### Interests
+- MERN Stack
+- AI/ML
+- Open Source
+- Prompt Engineering
+- Data Analysis
+
+### Currently Learning
+- DSA
+- Web Development
+- GitHub & Open Source
+
+### Projects
+- Online Movie Ticket Booking System
+- Online Gym Management System
+
+### Connect With Me
+- GitHub:https://github.com/saakshi1jha
